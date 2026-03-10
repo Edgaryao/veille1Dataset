@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="asset/index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:ital,wght@0,300;0,700;0,900;1,300&display=swap"
+        rel="stylesheet">
+    <title>Veille — Dataset</title>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header" id="acceuil">
+        <h2>Veille <span>·</span> Dataset</h2>
+        <nav class="nav-links">
+            <a href="#definition">Définition</a>
+            <a href="#collecte">Collecte</a>
+            <a href="#nettoyage">Nettoyage</a>
+            <a href="#analyse">Analyse</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="Acceuil" id="home">
+        <div class="contenu-acceuil">
+            <h1>Collecte, nettoyage<br>&amp; <em>analyse</em> de données</h1>
+            <h2>Dataset — Veille 1 · Groupe I</h2>
+        </div>
+    </section>
+
+    <!-- CONTENU PRINCIPAL -->
+    <main>
+        <section>
+            <h2 id="electricite">Dataset</h2>
+            <img src="asset/images/dt.jpg" alt="Illustration dataset">
+
+            <!-- DÉFINITION -->
+            <h3 id="definition">Définition</h3>
+            <p>
+                Un <strong>dataset</strong> (jeu de données en français) est une collection structurée
+                d'informations, généralement stockée dans un format tabulaire (lignes et colonnes)
+                comme un fichier CSV, Excel ou une base de données. Il regroupe des données cohérentes
+                sur un même thème, utilisées pour l'analyse, la statistique ou l'entraînement
+                d'algorithmes d'IA.
+            </p>
+            <p>On peut stocker un dataset dans plusieurs formats :</p>
+            <ul>
+                <li>Fichier CSV</li>
+                <li>Fichier Excel</li>
+                <li>Base de données (comme SQLite)</li>
+                <li>Objet manipulé dans Pandas en Python</li>
+            </ul>
+
+            <!-- UTILITÉ -->
+            <h3>Utilité</h3>
+            <p>
+                On utilise des datasets pour entraîner des modèles de Machine Learning, analyser des
+                tendances, prendre des décisions basées sur des faits et transformer des données brutes
+                en informations exploitables. Ils sont essentiels pour la recherche, l'IA et l'analyse métier.
+            </p>
+
+            <!-- COLLECTE -->
+            <h3 id="collecte">Collecte des données pour un Dataset</h3>
+            <p>
+                La collecte de données s'effectue principalement via le web scraping, les API, des
+                enquêtes, ou la réutilisation de sources ouvertes (Kaggle, data.gouv.fr). Ce processus
+                structuré nécessite de définir des objectifs clairs, de nettoyer les données et d'assurer
+                leur qualité.
+            </p>
+
+            <h4>Principales méthodes de collecte</h4>
+            <div class="methodes-grid">
+                <div class="card-methode">
+                    <div class="icon"><i class="fa-solid fa-spider"></i></div>
+                    <strong>Web Scraping</strong>
+                    <p>Extraction automatisée de données à partir de sites web.</p>
+                </div>
+                <div class="card-methode">
+                    <div class="icon"><i class="fa-solid fa-plug"></i></div>
+                    <strong>API</strong>
+                    <p>Accès direct et structuré aux données d'applications tierces.</p>
+                </div>
+                <div class="card-methode">
+                    <div class="icon"><i class="fa-solid fa-database"></i></div>
+                    <strong>Sources ouvertes</strong>
+                    <p>Plateformes comme Kaggle, Google Datasets ou data.gouv.fr.</p>
+                </div>
+                <div class="card-methode">
+                    <div class="icon"><i class="fa-solid fa-clipboard-list"></i></div>
+                    <strong>Enquêtes &amp; Sondages</strong>
+                    <p>Création de questionnaires pour collecter des données primaires.</p>
+                </div>
+                <div class="card-methode">
+                    <div class="icon"><i class="fa-solid fa-microchip"></i></div>
+                    <strong>Capteurs IoT</strong>
+                    <p>Enregistrement de comportements ou données de l'Internet des Objets.</p>
+                </div>
+                <div class="card-methode">
+                    <div class="icon"><i class="fa-solid fa-building"></i></div>
+                    <strong>Données internes</strong>
+                    <p>Extraction depuis des systèmes CRM ou ERP de l'entreprise.</p>
+                </div>
+            </div>
+
+            <!-- NETTOYAGE -->
+            <section>
+                <h2 id="nettoyage">Nettoyage d'un Dataset</h2>
+                <p>
+                    Nettoyer un dataset consiste à supprimer les incohérences, doublons et erreurs,
+                    et à gérer les valeurs manquantes pour fiabiliser l'analyse. Ce processus inclut
+                    le profilage pour identifier les problèmes, la normalisation des formats,
+                    la correction des erreurs, le dédoublonnage et la validation.
+                </p>
+
+                <h4>Étapes clés du nettoyage</h4>
+                <div class="etapes-list">
+                    <div class="etape-item">
+                        <div class="etape-num">01</div>
+                        <div class="etape-content">
+                            <strong>Profilage / Audit des données</strong>
+                            <span>Analyser le jeu de données pour identifier les erreurs, valeurs manquantes et
+                                incohérences.</span>
+                        </div>
+                    </div>
+                    <div class="etape-item">
+                        <div class="etape-num">02</div>
+                        <div class="etape-content">
+                            <strong>Traitement des données manquantes</strong>
+                            <span>Supprimer les lignes/colonnes vides ou les remplacer par des valeurs cohérentes
+                                (imputation).</span>
+                        </div>
+                    </div>
+                    <div class="etape-item">
+                        <div class="etape-num">03</div>
+                        <div class="etape-content">
+                            <strong>Suppression des doublons</strong>
+                            <span>Identifier et éliminer les enregistrements redondants pour éviter les erreurs de
+                                calcul.</span>
+                        </div>
+                    </div>
+                    <div class="etape-item">
+                        <div class="etape-num">04</div>
+                        <div class="etape-content">
+                            <strong>Normalisation et formatage</strong>
+                            <span>Harmoniser les formats (dates, unités, majuscules/minuscules) et corriger les erreurs
+                                de saisie.</span>
+                        </div>
+                    </div>
+                    <div class="etape-item">
+                        <div class="etape-num">05</div>
+                        <div class="etape-content">
+                            <strong>Traitement des outliers</strong>
+                            <span>Identifier et gérer les valeurs extrêmes qui peuvent fausser les résultats.</span>
+                        </div>
+                    </div>
+                    <div class="etape-item">
+                        <div class="etape-num">06</div>
+                        <div class="etape-content">
+                            <strong>Validation</strong>
+                            <span>Vérifier que les données nettoyées respectent les règles métiers et sont
+                                cohérentes.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ANALYSE -->
+                <h2 id="analyse">Analyse des données d'un Dataset</h2>
+                <p>
+                    Une fois les données collectées et nettoyées, l'analyse commence.
+                    C'est la phase où les données deviennent de la <strong>connaissance exploitable</strong>.
+                </p>
+
+                <div class="analyse-step">
+                    <h3>1. Vérification</h3>
+                    <ul>
+                        <li>Vérifier le nombre de lignes et colonnes (<code>df.shape</code>)</li>
+                        <li>Identifier les types de données (nombres, texte, dates…)</li>
+                        <li>Calculer les statistiques basiques : moyenne, médiane, min, max (<code>df.describe()</code>)
+                        </li>
+                        <li>Vérifier les valeurs manquantes restantes ou anomalies résiduelles</li>
+                    </ul>
+
+                </div>
+
+                <div class="analyse-step">
+                    <h3>2. Visualiser les données</h3>
+                    <p>Les graphiques permettent de détecter tendances et anomalies :</p>
+                    <ul>
+                        <li><strong>Histogrammes</strong> → distribution des valeurs</li>
+                        <li><strong>Boxplots</strong> → détection des outliers</li>
+                        <li><strong>Scatterplots</strong> → relations entre deux variables</li>
+                        <li><strong>Heatmaps</strong> → corrélations entre plusieurs variables</li>
+                    </ul>
+
+                </div>
+
+                <div class="analyse-step">
+                    <h3>3. Identifier les corrélations</h3>
+                    <ul>
+                        <li><strong>Corrélation positive</strong> → quand une variable augmente, l'autre augmente</li>
+                        <li><strong>Corrélation négative</strong> → quand une variable augmente, l'autre diminue</li>
+                    </ul>
+                </div>
+
+                <div class="analyse-step">
+                    <h3>4. Détecter motifs et anomalies</h3>
+                    <ul>
+                        <li>Valeurs extrêmes ou atypiques</li>
+                        <li>Groupes ou clusters naturels</li>
+                        <li>Tendances saisonnières ou temporelles</li>
+                    </ul>
+                </div>
+
+                <div class="analyse-step">
+                    <h3>5. Synthétiser les résultats</h3>
+                    <p>À la fin de l'analyse, tu devrais pouvoir répondre à :</p>
+                    <ul>
+                        <li>Quelle est la distribution générale des données ?</li>
+                        <li>Quelles variables sont les plus importantes ?</li>
+                        <li>Y a-t-il des tendances ou anomalies notables ?</li>
+                    </ul>
+                </div>
+
+                <h4>En résumé — Les 5 étapes</h4>
+                <ol>
+                    <li>Explorer et comprendre la structure</li>
+                    <li>Visualiser pour repérer patterns et anomalies</li>
+                    <li>Identifier relations et corrélations</li>
+                    <li>Détecter valeurs aberrantes et tendances</li>
+                    <li>Préparer les données pour la modélisation ou la prise de décision</li>
+                </ol>
+
+            </section>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer" id="footer">
+        <div class="footer-container">
+
+            <div class="footer-section">
+                <h3>Mon Site</h3>
+                <p>Veille 1 Groupe I</p>
+                <p>Collecte, nettoyage<br>&amp; analyse de données.</p>
+            </div>
+
+            <div class="footer-section">
+                <div class="footer-links">
+                    <h3>Liens</h3>
+                    <a href="#electricite"><i class="fa-solid fa-bolt"></i> Electricité</a>
+                    <a href="#ordinateur"><i class="fa-solid fa-computer"></i> Ordinateur</a>
+                    <a href="#logiciels"><i class="fa-solid fa-gear"></i> Logiciels</a>
+                    <a href="#internet"><i class="fa-solid fa-globe"></i> Internet</a>
+                    <a href="#smartphone"><i class="fa-solid fa-mobile"></i> Smartphone</a>
+                    <a href="#IA"><i class="fa-solid fa-robot"></i> IA</a>
+                    <a href="#superordinateurs"><i class="fa-solid fa-laptop"></i> Super-ordi</a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3>Contacts</h3>
+                <p><i class="fa-solid fa-envelope"></i> <a href="mailto:edgaryao2@gmail.com">edgaryao2@gmail.com</a></p>
+                <p><i class="fa-solid fa-phone"></i> <a href="tel:+2250500028163">+225 05 000 28 163</a></p>
+                <p><i class="fa-brands fa-github"></i> <a href="https://github.com/edgaryao"
+                        target="_blank">github.com/edgaryao</a></p>
+            </div>
+
+            <div class="fleche">
+                <a href="#home" title="Retour en haut"><i class="fa-solid fa-arrow-up"></i></a>
+            </div>
+
+        </div>
+        <div class="footer-bottom">
+            © 2026 Veille 1 — Tous droits réservés
+        </div>
+    </footer>
+
+</body>
+
+</html>

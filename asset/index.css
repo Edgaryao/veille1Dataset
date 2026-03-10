@@ -1,0 +1,678 @@
+/* ================================
+   VEILLE — DATASET  |  style.css
+   ================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* ── VARIABLES ── */
+:root {
+    --bleu: #2563eb;
+    --bleu-hover: #1d4ed8;
+    --bleu-clair: #dbeafe;
+    --bleu-pale: #eff6ff;
+    --vert: #059669;
+    --texte: #111827;
+    --texte-doux: #374151;
+    --gris: #6b7280;
+    --gris-clair: #9ca3af;
+    --bordure: #e5e7eb;
+    --fond: #f9fafb;
+    --blanc: #ffffff;
+    --noir: #0f172a;
+    --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08), 0 1px 2px rgba(0, 0, 0, 0.04);
+    --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08), 0 2px 4px rgba(0, 0, 0, 0.04);
+    --shadow-lg: 0 10px 28px rgba(0, 0, 0, 0.1), 0 4px 8px rgba(0, 0, 0, 0.04);
+    --radius: 10px;
+}
+
+/* ── RESET ── */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    color: var(--texte);
+    background: var(--fond);
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* ════════════════════════════════
+   HEADER
+════════════════════════════════ */
+.header {
+    background: var(--noir);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 48px;
+    height: 64px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
+}
+
+.header h2 {
+    color: var(--blanc);
+    font-size: 0.95rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.header h2::before {
+    content: '';
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--bleu);
+    display: inline-block;
+}
+
+.header h2 span {
+    color: var(--bleu);
+}
+
+.nav-links {
+    display: flex;
+    gap: 4px;
+}
+
+.nav-links a {
+    color: rgba(255, 255, 255, 0.55);
+    text-decoration: none;
+    font-size: 0.83rem;
+    font-weight: 500;
+    padding: 6px 14px;
+    border-radius: 6px;
+    transition: all 0.2s;
+}
+
+.nav-links a:hover {
+    color: var(--blanc);
+    background: rgba(255, 255, 255, 0.08);
+}
+
+/* ════════════════════════════════
+   HERO
+════════════════════════════════ */
+.Acceuil {
+    background: var(--noir);
+    padding: 90px 48px 80px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Ligne lumineuse en bas du hero */
+.Acceuil::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 10%;
+    right: 10%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--bleu), transparent);
+}
+
+.contenu-acceuil {
+    position: relative;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.contenu-acceuil h1 {
+    color: var(--blanc);
+    font-size: clamp(2rem, 4.5vw, 3.2rem);
+    font-weight: 700;
+    line-height: 1.15;
+    margin-bottom: 16px;
+    letter-spacing: -0.5px;
+}
+
+.contenu-acceuil h1 em {
+    color: var(--bleu);
+    font-style: normal;
+    position: relative;
+}
+
+/* Soulignement décoratif sous "analyse" */
+.contenu-acceuil h1 em::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -4px;
+    height: 3px;
+    background: var(--bleu);
+    border-radius: 2px;
+    opacity: 0.5;
+}
+
+.contenu-acceuil h2 {
+    color: rgba(255, 255, 255, 0.38);
+    font-size: 0.82rem;
+    font-weight: 400;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+/* ════════════════════════════════
+   MAIN
+════════════════════════════════ */
+main {
+    max-width: 840px;
+    margin: 0 auto;
+    padding: 64px 24px 120px;
+}
+
+/* ════════════════════════════════
+   TITRES
+════════════════════════════════ */
+h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--texte);
+    margin: 56px 0 18px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+h2::before {
+    content: '';
+    width: 4px;
+    height: 24px;
+    background: var(--bleu);
+    border-radius: 2px;
+    flex-shrink: 0;
+}
+
+h2#electricite {
+    font-size: 1.9rem;
+    color: var(--texte);
+    margin-top: 0;
+}
+
+h2#electricite::before {
+    height: 32px;
+}
+
+h3 {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--texte-doux);
+    margin: 32px 0 10px;
+}
+
+h4 {
+    font-size: 0.72rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2.5px;
+    color: var(--bleu);
+    margin: 28px 0 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+h4::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--bordure);
+}
+
+/* ════════════════════════════════
+   IMAGE
+════════════════════════════════ */
+img {
+    width: 100%;
+    max-height: 320px;
+    object-fit: cover;
+    border-radius: var(--radius);
+    margin: 24px 0 32px;
+    border: 1px solid var(--bordure);
+    box-shadow: var(--shadow-md);
+}
+
+/* ════════════════════════════════
+   TEXTE
+════════════════════════════════ */
+p {
+    color: var(--texte-doux);
+    margin-bottom: 14px;
+    font-size: 0.96rem;
+    line-height: 1.8;
+}
+
+strong {
+    color: var(--texte);
+    font-weight: 600;
+}
+
+code {
+    background: var(--bleu-pale);
+    color: var(--bleu);
+    padding: 2px 7px;
+    border-radius: 5px;
+    font-size: 0.86em;
+    font-family: 'Courier New', monospace;
+    font-weight: 500;
+    border: 1px solid var(--bleu-clair);
+}
+
+/* ════════════════════════════════
+   LISTES
+════════════════════════════════ */
+ul,
+ol {
+    list-style: none;
+    padding: 0;
+    margin: 12px 0 22px;
+}
+
+ul li,
+ol li {
+    padding: 11px 16px 11px 42px;
+    margin-bottom: 6px;
+    background: var(--blanc);
+    border: 1px solid var(--bordure);
+    border-radius: var(--radius);
+    font-size: 0.92rem;
+    color: var(--texte-doux);
+    position: relative;
+    box-shadow: var(--shadow-sm);
+    transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
+}
+
+ul li:hover,
+ol li:hover {
+    border-color: var(--bleu-clair);
+    box-shadow: var(--shadow-md);
+    transform: translateX(3px);
+}
+
+ul li::before {
+    content: '▸';
+    position: absolute;
+    left: 15px;
+    color: var(--bleu);
+    font-size: 0.8rem;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+ol {
+    counter-reset: liste;
+}
+
+ol li {
+    counter-increment: liste;
+}
+
+ol li::before {
+    content: counter(liste);
+    position: absolute;
+    left: 12px;
+    background: var(--bleu);
+    color: white;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    font-size: 0.7rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+/* ════════════════════════════════
+   BLOC CODE
+════════════════════════════════ */
+pre {
+    background: #0f172a;
+    color: #93c5fd;
+    padding: 20px 22px;
+    border-radius: var(--radius);
+    font-family: 'Courier New', monospace;
+    font-size: 0.84rem;
+    line-height: 1.8;
+    overflow-x: auto;
+    margin: 14px 0 26px;
+    border: 1px solid #1e293b;
+    box-shadow: var(--shadow-md);
+    position: relative;
+}
+
+/* Badge "Python" en haut à droite */
+pre::before {
+    content: 'Python';
+    position: absolute;
+    top: 10px;
+    right: 14px;
+    font-size: 0.65rem;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: rgba(147, 197, 253, 0.4);
+}
+
+/* ════════════════════════════════
+   CARDS MÉTHODES
+════════════════════════════════ */
+.methodes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 14px;
+    margin: 16px 0 32px;
+}
+
+.card-methode {
+    background: var(--blanc);
+    border: 1px solid var(--bordure);
+    border-radius: var(--radius);
+    padding: 20px;
+    box-shadow: var(--shadow-sm);
+    transition: box-shadow 0.25s, border-color 0.25s, transform 0.25s;
+}
+
+.card-methode:hover {
+    border-color: var(--bleu-clair);
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-3px);
+}
+
+.card-methode .icon {
+    width: 40px;
+    height: 40px;
+    background: var(--bleu-pale);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--bleu);
+    font-size: 16px;
+    margin-bottom: 12px;
+    transition: background 0.2s;
+}
+
+.card-methode:hover .icon {
+    background: var(--bleu-clair);
+}
+
+.card-methode strong {
+    display: block;
+    font-size: 0.94rem;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: var(--texte);
+}
+
+.card-methode p {
+    font-size: 0.84rem;
+    color: var(--gris);
+    margin: 0;
+    line-height: 1.55;
+}
+
+/* ════════════════════════════════
+   TIMELINE NETTOYAGE
+════════════════════════════════ */
+.etapes-list {
+    margin: 14px 0 32px;
+}
+
+.etape-item {
+    display: flex;
+    gap: 16px;
+    padding-bottom: 24px;
+    position: relative;
+}
+
+/* Ligne verticale entre les étapes */
+.etape-item:not(:last-child)::before {
+    content: '';
+    position: absolute;
+    left: 17px;
+    top: 40px;
+    bottom: 0;
+    width: 2px;
+    background: linear-gradient(to bottom, var(--bleu-clair), var(--bordure));
+}
+
+.etape-num {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: var(--bleu);
+    color: white;
+    font-size: 0.72rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    position: relative;
+    z-index: 1;
+    box-shadow: 0 0 0 4px var(--bleu-pale);
+}
+
+.etape-content {
+    background: var(--blanc);
+    border: 1px solid var(--bordure);
+    border-radius: var(--radius);
+    padding: 14px 18px;
+    flex: 1;
+    box-shadow: var(--shadow-sm);
+}
+
+.etape-content strong {
+    display: block;
+    font-size: 0.93rem;
+    font-weight: 600;
+    margin-bottom: 4px;
+    color: var(--texte);
+}
+
+.etape-content span {
+    font-size: 0.87rem;
+    color: var(--gris);
+    line-height: 1.55;
+}
+
+/* ════════════════════════════════
+   BLOCS ANALYSE
+════════════════════════════════ */
+.analyse-step {
+    background: var(--blanc);
+    border: 1px solid var(--bordure);
+    border-left: 4px solid var(--bleu);
+    border-radius: var(--radius);
+    padding: 22px 26px;
+    margin-bottom: 16px;
+    box-shadow: var(--shadow-sm);
+    transition: box-shadow 0.2s;
+}
+
+.analyse-step:hover {
+    box-shadow: var(--shadow-md);
+}
+
+.analyse-step h3 {
+    margin-top: 0;
+    margin-bottom: 12px;
+    color: var(--texte);
+}
+
+/* ════════════════════════════════
+   FOOTER
+════════════════════════════════ */
+.footer {
+    background: var(--noir);
+    padding: 56px 48px 0;
+}
+
+.footer-container {
+    max-width: 960px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    gap: 48px;
+    padding-bottom: 48px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    position: relative;
+}
+
+.footer-section h3 {
+    color: var(--blanc);
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin: 0 0 16px;
+    border: none;
+    padding: 0;
+    letter-spacing: 0.5px;
+}
+
+/* Remise à zéro des styles h2 pour le footer */
+.footer-section h3::before {
+    display: none;
+}
+
+.footer-section p {
+    font-size: 0.84rem;
+    color: rgba(255, 255, 255, 0.45);
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+
+.footer-section a {
+    color: rgba(255, 255, 255, 0.45);
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.footer-section a:hover {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.footer-links {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+}
+
+.footer-links h3 {
+    grid-column: 1 / -1;
+}
+
+.footer-links a {
+    font-size: 0.76rem;
+    color: rgba(255, 255, 255, 0.38);
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 6px 9px;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 6px;
+    transition: all 0.2s;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: var(--blanc);
+    border-color: rgba(37, 99, 235, 0.5);
+    background: rgba(37, 99, 235, 0.08);
+}
+
+.fleche {
+    position: absolute;
+    bottom: 48px;
+    right: 0;
+}
+
+.fleche a {
+    width: 40px;
+    height: 40px;
+    background: var(--bleu);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-decoration: none;
+    box-shadow: var(--shadow-md);
+    transition: background 0.2s, transform 0.2s;
+}
+
+.fleche a:hover {
+    background: var(--bleu-hover);
+    transform: translateY(-3px);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding: 20px;
+    font-size: 0.76rem;
+    color: rgba(255, 255, 255, 0.18);
+    letter-spacing: 0.5px;
+}
+
+/* ════════════════════════════════
+   RESPONSIVE
+════════════════════════════════ */
+@media (max-width: 700px) {
+    .header {
+        padding: 0 20px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .Acceuil {
+        padding: 64px 20px 56px;
+    }
+
+    main {
+        padding: 44px 16px 80px;
+    }
+
+    .methodes-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer {
+        padding: 40px 20px 0;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .footer-links {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .fleche {
+        bottom: 32px;
+    }
+}
